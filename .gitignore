@@ -1,0 +1,6 @@
+.env
+*.env
+.env.*
+bookings/
+__pycache__/
+.venv/
